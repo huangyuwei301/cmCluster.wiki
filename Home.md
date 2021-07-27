@@ -25,6 +25,6 @@ The details of these required files will be described in data preparation
 
 **Demo figures**
 
-_**Connect us**_
+**Connect us**
 
 Please connect us through email.
