@@ -1,4 +1,4 @@
-**cmCluster: A novel cell marker-based clustering and cell type identification method for scRNA-seq data**
+# **cmCluster: A novel cell marker-based clustering and cell type identification method for scRNA-seq data**
 
 cmCluster (cell marker-based clustering method) is a clustering method for single cell transcriptome analysis to adjust clusters based on the benchmark of general gene markers. The cell cluster that are more in line with the biological cell types will improve the accuracy of subsequent biological analysis, reduce artificial bias, and facilitate the comparison and analysis of multiple studies.
 
