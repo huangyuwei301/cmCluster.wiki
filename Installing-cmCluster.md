@@ -25,20 +25,23 @@ Download Seurat 2.3.4 and install it locally:
 ```
 install.packages('/test/software/Seurat_2.3.4.tar.gz ', repos = NULL)
 ```
-1. monocle
+2. monocle
 ```
 ```
-1. rhdf5
+3. rhdf5
 ```
 if (!requireNamespace("BiocManager", quietly = TRUE))
     install.packages("BiocManager")
 BiocManager::install("rhdf5")
 ```
-1. cellassign
+4. cellassign
 ```
+install.packages("devtools")
+devtools::install_github("Irrationone/cellassign")
 ```
-1. scanpy
+5. scanpy
 ```
+
 ```
 ### **Run source code to finish cmCluster**
 Then you can run cmCluster through source code directly:
