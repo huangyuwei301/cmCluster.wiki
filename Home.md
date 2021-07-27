@@ -2,7 +2,7 @@
 
 cmCluster (cell marker-based clustering method) is a clustering method for single cell transcriptome analysis to adjust clusters based on the benchmark of general gene markers. The cell cluster that are more in line with the biological cell types will improve the accuracy of subsequent biological analysis, reduce artificial bias, and facilitate the comparison and analysis of multiple studies.
 
-**Quickstart**
+# **Quickstart**
 
 See install for installation instructions with different choice.
 
@@ -12,19 +12,19 @@ Or install required software in your own computer and run cmCluster through R co
 
 Here we recommend the shell commands with singularity in Linux system as this will increase the efficiency of analysis for big data.
 
-**Software requirements**
+# **Software requirements**
 * python3 and module scanpy 1.4.4
 * Seurat 2.3.4(with function Convert), monocle 2 and rhdf5 2.26.2 in R 3.5.1
 * cellassign in R 3.6.1
 
-**Data requirements**
+# **Data requirements**
 cmCluster requires:
 * a raw counts matrix of single-cell RNA-Seq expression
 * a cell marker list of certain cell types
 The details of these required files will be described in data preparation
 
-**Demo figures**
+# **Demo figures**
 
-**Connect us**
+# **Connect us**
 
 Please connect us through email.
