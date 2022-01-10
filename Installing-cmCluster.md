@@ -27,6 +27,10 @@ install.packages('/test/software/Seurat_2.3.4.tar.gz ', repos = NULL)
 ```
 2. monocle
 ```
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("monocle")
 ```
 3. rhdf5
 ```
@@ -41,9 +45,7 @@ devtools::install_github("Irrationone/cellassign")
 ```
 5. scanpy
 ```
-
+pip3 install scanpy
 ```
 ### **Run source code to finish cmCluster**
-Then you can run cmCluster through source code directly:
-```
-```
+Then you can run cmCluster through source code directly. The original R code can be found under folder function_code.
