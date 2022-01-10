@@ -29,10 +29,10 @@ The details of these required files will be described in data preparation
 ![pipeline](https://github.com/huangyuwei301/cmCluster/blob/main/demo-picture.png)
 
 # **Connect us**
-Phone
+Phone: 
 +86-21-54920457
 
-Email
+Email: 
 bioinfo@picb.ac.cn
 
 Please connect us through email.
