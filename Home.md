@@ -2,7 +2,7 @@
 
 cmCluster (cell marker-based clustering method) is a clustering method for single cell transcriptome analysis to adjust clusters based on the benchmark of general gene markers. The cell cluster that are more in line with the biological cell types will improve the accuracy of subsequent biological analysis, reduce artificial bias, and facilitate the comparison and analysis of multiple studies.
 
-![pipeline](https://github.com/huangyuwei301/cmCluster/cmCluster.png)
+![pipeline](https://github.com/huangyuwei301/cmCluster/blob/main/cmCluster.png)
 
 # **Quickstart**
 
@@ -26,6 +26,7 @@ cmCluster requires:
 The details of these required files will be described in data preparation
 
 # **Demo figures**
+![pipeline](https://github.com/huangyuwei301/cmCluster/blob/main/demo-picture.png)
 
 # **Connect us**
 
