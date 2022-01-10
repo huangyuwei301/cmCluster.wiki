@@ -4,8 +4,8 @@
 Download the pre-built singularity images to the folder of cmCluster source code from:
 ```
 mkdir sourcePath/singularity && cd sourcePath/singularity
-wget
 ```
+Please contact us to get singularity images.
 
 Turn into the work path of source code and input parameters (_absolute path of data input path, output path, run name and window size_) to create_cmCluster_sh.py to create shell code：
 ```
