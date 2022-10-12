@@ -8,7 +8,7 @@ cmCluster (cell marker-based clustering method) is a clustering method for singl
 
 See install for installation instructions with different choice.
 
-You can download required mirrors of singularity and run cmCluster in your Linux system by shell commands.
+You can download required mirrors of singularity and run cmCluster in your Linux system by shell commands as described in [using-container-images](https://github.com/huangyuwei301/cmCluster/wiki/Installing-cmCluster#using-container-images).
 
 Or install required software in your own computer and run cmCluster through R commands directly.
 
