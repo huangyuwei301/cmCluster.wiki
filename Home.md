@@ -37,12 +37,14 @@ python3 sourcePath/function_code/ori_cluster_annotation.py -i outputDataPath/run
 Running cmCluster to get proper clustering results.
 
 ```
+### 7. cmCluster
 Rscript sourcePath/function_code/ori_cmCluster.R -i outputDataPath/runName -o outputDataPath/runName/evaluate -r runName
 ```
 
 Visualization of cmCluster results.
 
 ```
+### 8. visualization
 Rscript sourcePath/function_code/get_triangle_matrix.R -i outputDataPath/runName/evaluate -o outputDataPath/runName/statistic -r runName
 ```
 
