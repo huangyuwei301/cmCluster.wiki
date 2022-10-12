@@ -12,6 +12,28 @@ You can download required mirrors of singularity and run cmCluster in your Linux
 
 Or install required software in your own computer and run cmCluster through R commands directly.
 
+Data preparation and input data production for cmCluster.
+
+```
+### 1. preprocess expression matrix from cellranger output and normalization
+Rscript sourcePath/function_code/ori_seurat.R -i outputDataPath/runName/raw_data -o outputDataPath/runName/runName -s specias -p None
+
+### 2. cluster by different parameter list
+Rscript sourcePath/function_code/ori_seurat_cluster.R -i outputDataPath/runName/runName -o outputDataPath/runName/cluster/runName -s specias -w windowsize
+
+### 3. compare cluster in step2 to get corresponding clusters
+Rscript sourcePath/function_code/splitcell_mergecluster.R -i outputDataPath/runName/cluster -o outputDataPath/runName -r runName
+
+### 4. get cells always in the same clusters
+Rscript sourcePath/function_code/sc-clusterann.R -i outputDataPath/runName -o outputDataPath/runName -r runName -n runName.pca.clean_data.RData
+
+### 5. get cells in different clusters
+Rscript sourcePath/function_code/sc-clustersf.R -i outputDataPath/runName -o outputDataPath/runName -r runName -n runName.pca.clean_data.RData
+
+### 6. annotation cluster by give markers
+python3 sourcePath/function_code/ori_cluster_annotation.py -i outputDataPath/runName -o outputDataPath/runName -n runName -im user_marker.txt
+```
+
 Here we recommend the shell commands with singularity in Linux system as this will increase the efficiency of analysis for big data.
 
 # **Software requirements**
