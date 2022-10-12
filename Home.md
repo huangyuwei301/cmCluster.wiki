@@ -34,6 +34,18 @@ Rscript sourcePath/function_code/sc-clustersf.R -i outputDataPath/runName -o out
 python3 sourcePath/function_code/ori_cluster_annotation.py -i outputDataPath/runName -o outputDataPath/runName -n runName -im user_marker.txt
 ```
 
+Running cmCluster to get proper clustering results.
+
+```
+Rscript sourcePath/function_code/ori_cmCluster.R -i outputDataPath/runName -o outputDataPath/runName/evaluate -r runName
+```
+
+Visualization of cmCluster results.
+
+```
+Rscript sourcePath/function_code/get_triangle_matrix.R -i outputDataPath/runName/evaluate -o outputDataPath/runName/statistic -r runName
+```
+
 Here we recommend the shell commands with singularity in Linux system as this will increase the efficiency of analysis for big data.
 
 # **Software requirements**
